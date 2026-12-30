@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>modern axシリーズ: No.2 Kampff</title>
+
+<style>
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #EEEEEE;
+}
+
+.btl-wrapper {
+  width: 760px;
+  margin: 0 auto;
+  background: #EEEEEE;
+  padding: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.section-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #2040B0;
+  margin: 24px 0 12px;
+  border-bottom: 2px solid #2040B0;
+  padding-bottom: 6px;
+}
+
+/* タイトル */
+.btl-title {
+  text-align: center;
+  color: #2040B0;
+  font-size: 2rem;
+  margin: 10px 0 4px 0; /* 旧B技研の“すぐ下に田の字”感 */
+}
+
+/* TABLE は枠なし・collapse なし */
+.btl-table {
+  width: 760px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* td の余白ゼロ */
+.btl-table td {
+  margin: 0;
+  padding: 0;
+  border: none;
+  vertical-align: top;
+}
+
+/* 画像セル：行ボックスを完全に殺す（青線対策の決定打） */
+.imgcell {
+  line-height: 0;
+  font-size: 0;
+}
+
+img {
+  display: block;
+  border: none;
+}
+
+/* TOC セル内部余白 */
+.toc-inner {
+  padding: 20px;
+}
+
+/* What's New セル内部余白 */
+.content-inner {
+  padding: 20px;
+}
+
+/* TOC 行（24px 行高） */
+.toc-item {
+  display: flex;
+  align-items: center;
+  height: 24px;
+  line-height: 24px;
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+}
+
+/* 罫線画像（24×24 PNG） */
+.toc-item img {
+  width: 24px;
+  height: 24px;
+  margin: 0 4px 0 0;
+  padding: 0;
+}
+
+/* What's New の行 */
+.btl-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.btl-row a {
+  color: #2040B0;
+  text-decoration: none;
+}
+
+.btl-row a:hover {
+  text-decoration: underline;
+}
+
+/* セクションタイトル */
+.section-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #FF1010;
+  margin-bottom: 8px;
+}
+
+/* フッター */
+.btl-footer {
+  text-align: center;
+  background: #EEE;
+  padding: 10px;
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #2040B0;
+}
+</style>
+</head>
+<body>
+
+<div class="btl-wrapper">
+
+  <div class="btl-title">modern ax 2号機 Kampff</div>
+
+  <table class="btl-table">
+
+    <!-- 上段 -->
+    <tr>
+      <td width="300" class="imgcell">
+        <img src="../../images/kampff_ax.png" width="300" alt="Kampff ax key">
+      </td>
+      
+	  <td>
+        <div class="content-inner">
+		  <div>
+		  modern axキーボード Kampffの紹介ページです。<BR>
+		  「キーに画面を付けたら、キーボードはどう変わる？」<BR>
+		  modern axはそれを研究するプロジェクトで、Kampffはその試作2号機です。
+		  </div>
+
+          <div class="section-title">What's New</div>
+
+          <div class="btl-row">
+            冬コミでKampffを公開
+            <b>2026/12/31</b>
+          </div>
+      </td>
+    </tr>
+    <!-- 下段 -->
+    <tr>
+      <td class="toccell" colspan="2">
+		■Kampffとは？<BR>
+		キーに小さな画面を13個内蔵し、操作と表示を一体化したキーボードの研究試作機です。<BR>
+		60%キーボードの奥側にピッタリ収まり、一緒に使えます。
+		<img src="../../images/kampff.png">
+      </td>
+    </tr>
+	<HR>
+	<tr>
+      <td class="toccell" colspan="2">
+	    ■通常表示<BR>
+		起動時にはaxロゴとF1～F12キー名を表示します。<BR>
+		<img src="../../images/kampff_key.png">
+	  </td>
+    </tr>
+	<tr>	
+      <td width="300" class="imgcell">
+		<img src="../../images/not_attention_queue.png">		
+	  </td>
+	  <td></td>
+    </tr>
+		<tr>	
+      <td class="toccell" colspan="2">
+		■Attention Queue表示<BR>
+		Windowsアプリから通知情報を受け取ると、キーの画面にAttention(注意喚起)を表示します。
+		<UL>
+		<LI>axキー: 最上位の注意喚起を表示
+		<LI>F1キー: 2番目の注意喚起を表示
+		<LI>F2キー: 3番目の注意喚起を表示
+		<LI>:
+		<LI>F12キー:13番目の注意喚起を表示
+		</UL>
+		優先度・緊急度に応じて、黄背景や赤背景、緑背景を表示します。<BR>
+		このデモは、冬コミに向けて作業している人に届く通知に対するAttention Queueを表示しています。<BR>
+		赤←黄←緑 の順に優先度・緊急度が高い通知です。<BR>
+		赤はまっ先に確認しないといけない通知、<BR>
+		黄色は優先的に確認しないといけない通知、<BR>
+		緑は少しくらいほっといても大丈夫な通知、のイメージです。<BR>
+		このデモの人は冬コミに関するタスクと、2月のイベント、春の合同イベント、
+		のタスクを抱えていると仮定しています。<BR>
+		3分間のデモの途中で、赤の突発緊急案件(冬コミ 再入稿)が発生します(笑
+	  </td>
+	</tr>
+	<tr>	
+      <td>
+		<img src="../../images/attention_queue_yellow.png">
+	  </td>
+      <td>
+		<img src="../../images/attention_queue_red.png">
+	  </td>
+    </tr>
+	<HR>
+	<tr>
+      <td class="toccell" colspan="2">
+		■キー操作
+		Attention(注意喚起)の表示されたキーを押すと、その通知に関連する操作を実行します。<BR>
+		(デモでは、その通知に関連するWebページ(URL)が開きます。<BR><BR>
+		■なぜ作った？
+		<UL>
+		<LI>試作1号機Rachaelは表示を備えたキー3つのそれぞれが機能を持っていますが、<BR>
+		表示を備えたキーをもっと増やすと、キーボードがもっと使いやすくなるのでは？と考え、試しに作りました。
+		<LI>研究員はとても忘れっぽいみたいなので、通知を忘れないようにする
+		Attention Queue機能の実験のために作りました。
+		</UL>
+		■Attention Queueとは？
+		<UL>
+		<LI>忘れてはいけないことを、忘れないように表示し続ける仕組みです。
+		<LI>通知は、時間が経つと画面から消えてしまいます。<BR>
+		Kampffでは、忘れてはいけない通知をキーの画面に表示し続けます。
+		<LI>左側ほど優先度が高く、右側ほど優先度が低い通知です。
+		<LI>通知が表示されたキーを押すと、対応する通知に関するアプリ(今回のデモではWebページ)を開き、
+		通知の現在の進捗状況を確認することができます。
+		<LI>どの通知にアクセスするか、いつ通知に関する状況を進めるか、はユーザ自身で判断します。
+		</UL>
+		■デモに用いた要素技術
+		<UL>
+		<LI>ハードウェア
+		<UL>
+		<LI>0.42インチTFTの複数表示制御
+		<LI>キーキャップ内蔵TFTとキーボード基板を接続するFPC/FFC機構設計技術
+		</UL>
+		<LI>ソフトウェア
+		<UL>
+		<LI>Windowsアプリとキーボード間のUSB CDC通信
+		<LI>複数キーを連動して変更する制御
+		<LI>Attention Queue制御(キー表示内容変更)
+		<LI>キー操作とWindows側の機能を連携させる制御
+		</UL>
+		</UL>
+	  </td>
+	</tr>
+	<tr>
+      <td class="toccell" colspan="2">
+		Kampffは、映画ブレードランナーにでてくるフォークト・カンプフ装置です。<BR>
+		キャラじゃないんかーい！はごもっともですが、今までにないデバイス、を意識したコードネームにしました。<BR>
+	  </td>
+    </tr>
+  </table>
+
+  <div class="btl-footer">
+    Copyright(c) 2026 Shuich NAKAMURA All rights reserved<br>
+    You can link this page freely.<br>
+  </div>
+
+</div>

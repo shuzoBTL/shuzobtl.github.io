@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>B級なmodern axキーボードの研究</title>
+
+<style>
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #FFFFFF;
+}
+
+.btl-wrapper {
+  width: 760px;
+  margin: 0 auto;
+}
+
+/* タイトル */
+.btl-title {
+  text-align: center;
+  color: #2040B0;
+  font-size: 2rem;
+  margin: 10px 0 4px 0; /* 旧B技研の“すぐ下に田の字”感 */
+}
+
+/* TABLE は枠なし・collapse なし */
+.btl-table {
+  width: 760px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* td の余白ゼロ */
+.btl-table td {
+  margin: 0;
+  padding: 0;
+  border: none;
+  vertical-align: top;
+}
+
+/* 画像セル：行ボックスを完全に殺す（青線対策の決定打） */
+.imgcell {
+  line-height: 0;
+  font-size: 0;
+}
+
+img {
+  display: block;
+  border: none;
+}
+
+/* TOC セル内部余白 */
+.toc-inner {
+  padding: 20px;
+}
+
+/* What's New セル内部余白 */
+.content-inner {
+  padding: 20px;
+}
+
+/* TOC 行（24px 行高） */
+.toc-item {
+  display: flex;
+  align-items: center;
+  height: 24px;
+  line-height: 24px;
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+}
+
+/* 罫線画像（24×24 PNG） */
+.toc-item img {
+  width: 24px;
+  height: 24px;
+  margin: 0 4px 0 0;
+  padding: 0;
+}
+
+/* What's New の行 */
+.btl-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.btl-row a {
+  color: #2040B0;
+  text-decoration: none;
+}
+
+.btl-row a:hover {
+  text-decoration: underline;
+}
+
+/* セクションタイトル */
+.section-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #FF1010;
+  margin-bottom: 8px;
+}
+
+/* フッター */
+.btl-footer {
+  text-align: center;
+  background: #EEE;
+  padding: 10px;
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #2040B0;
+}
+</style>
+</head>
+<body>
+
+<div class="btl-wrapper">
+
+  <div class="btl-title">B級なmodern axキーボードの研究</div>
+
+  <table class="btl-table">
+
+    <!-- 上段 -->
+    <tr>
+      <td width="300" class="imgcell">
+        <img src="../images/rachael_ax.png" width="300" alt="Rachael ax key">
+      </td>
+
+      <td>
+        <div class="content-inner">
+		  <div>
+		  キーに画面を付けたら、キーボードはどう変わる？<BR>
+		  modern axはそれを研究するプロジェクトです。
+		  </div>
+
+          <div class="section-title">What's New</div>
+
+          <div class="btl-row">
+            冬コミでRachael, Kampffを公開
+            <b>2026/12/31</b>
+          </div>
+      </td>
+    </tr>
+
+        <!-- 下段 -->
+    <tr>
+      <td class="toccell">
+        <div class="toc-inner">
+
+          <div class="section-title">Table Of Contents</div>
+
+          <div class="toc-item">
+            <img src="../images/li.png">
+            <span>modern axキーボードとは？</span>
+          </div>
+
+          <div class="toc-item">
+            <img src="../images/l.png">
+            <a href="mo_ax_concept/index.html">コンセプト詳細</a>
+          </div>
+
+          <div class="toc-item">
+            <img src="../images/li.png">
+            <span>modern axキーボードシリーズ</span>
+          </div>
+
+          <div class="toc-item">
+            <img src="../images/to.png">
+            <a href="Rachael/index.html">Rachael</a>
+          </div>
+
+          <div class="toc-item">
+            <img src="../images/l.png">
+            <a href="Kampff/index.html">Kampff</a>
+          </div>
+
+        </div>
+      </td>
+
+      <td class="imgcell">
+        <img src="../images/096_TFT.png" width="300" alt="0.96inch TFT">
+      </td>
+    </tr>
+
+  </table>
+
+  <div class="btl-footer">
+    Copyright(c) 1998–2002, 2026 Shuich NAKAMURA All rights reserved<br>
+    You can link this page freely.<br>
+  </div>
+
+</div>

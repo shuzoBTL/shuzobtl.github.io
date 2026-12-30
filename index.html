@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>B級技術研究所</title>
+
+<style>
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #FFFFFF;
+}
+
+.btl-wrapper {
+  width: 760px;
+  margin: 0 auto;
+}
+
+/* タイトル */
+.btl-title {
+  text-align: center;
+  color: #2040B0;
+  font-size: 2rem;
+  margin: 10px 0 4px 0; /* 旧B技研の“すぐ下に田の字”感 */
+}
+
+/* TABLE は枠なし・collapse なし */
+.btl-table {
+  width: 760px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* td の余白ゼロ */
+.btl-table td {
+  margin: 0;
+  padding: 0;
+  border: none;
+  vertical-align: top;
+}
+
+/* 画像セル：行ボックスを完全に殺す（青線対策の決定打） */
+.imgcell {
+  line-height: 0;
+  font-size: 0;
+}
+
+img {
+  display: block;
+  border: none;
+}
+
+/* TOC セル内部余白 */
+.toc-inner {
+  padding: 20px;
+}
+
+/* What's New セル内部余白 */
+.content-inner {
+  padding: 20px;
+}
+
+/* TOC 行（24px 行高） */
+.toc-item {
+  display: flex;
+  align-items: center;
+  height: 24px;
+  line-height: 24px;
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+}
+
+/* 罫線画像（24×24 PNG） */
+.toc-item img {
+  width: 24px;
+  height: 24px;
+  margin: 0 4px 0 0;
+  padding: 0;
+}
+
+/* What's New の行 */
+.btl-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.btl-row a {
+  color: #2040B0;
+  text-decoration: none;
+}
+
+.btl-row a:hover {
+  text-decoration: underline;
+}
+
+/* セクションタイトル */
+.section-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #FF1010;
+  margin-bottom: 8px;
+}
+
+/* フッター */
+.btl-footer {
+  text-align: center;
+  background: #EEE;
+  padding: 10px;
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #2040B0;
+}
+</style>
+</head>
+<body>
+
+<div class="btl-wrapper">
+
+  <div class="btl-title">B級技術研究所</div>
+
+  <table class="btl-table">
+
+    <!-- 上段 -->
+    <tr>
+      <td width="300" class="imgcell">
+        <img src="./images/hw.jpg" width="300" alt="hardware">
+      </td>
+
+      <td>
+        <div class="content-inner">
+
+          <div class="section-title">What's New</div>
+
+          <div class="btl-row">
+            <a href="./mo_ax/index.html">冬コミでmodern ax公開(ここをクリック)</a>
+            <b>2026/12/31</b>
+          </div>
+
+          <div class="btl-row">
+            <a href="#">Pechat 改造：USB-C 化と内部基板移植の成功</a>
+            <b>2026/04/26</b>
+          </div>
+
+          <div class="btl-row">
+            <a href="#">Pechat 改造：LED 移設と視認性向上の検証</a>
+            <b>2026/04/25</b>
+          </div>
+<div class="section-title">History</div>
+
+<div class="btl-row">
+  <span>1999/08/11　B級技術研究所 開設</span>
+</div>
+
+<div class="btl-row">
+  <span>1999〜2002 BeOSやFreeBSD、PCなどの研究</span>
+</div>
+
+<div class="btl-row">
+  <span>2026　活動再開</span>
+</div>
+
+      </td>
+    </tr>
+
+        <!-- 下段 -->
+    <tr>
+      <td class="toccell">
+        <div class="toc-inner">
+
+          <div class="section-title">Table Of Contents</div>
+
+          <div class="toc-item">
+            <img src="./images/li.png">
+            <span>B級技術研究所とは？</span>
+          </div>
+
+          <div class="toc-item">
+            <img src="./images/to.png">
+            <a href="./mo_ax/index.html">modern axシリーズ</a>
+          </div>
+
+          <div class="toc-item">
+            <img src="./images/to.png">
+            <a href="https://btl.hatenadiary.com/pechat-index">Pechat 改造(AIパンダちゃん)</a>
+          </div>
+
+          <div class="toc-item">
+            <img src="./images/l.png">
+            <a href="https://btl.hatenadiary.com/">FreeTalk（日記）</a>
+          </div>
+
+          <div class="toc-item">
+            <img src="./images/li.png">
+            <span>Archive (1998–2001)</span>
+          </div>
+
+          <div class="toc-item">
+            <img src="./images/to.png">
+            <a href="https://web.archive.org/web/20010901224033/http://www.asahi-net.or.jp/~wr7s-nkmr/index.htm" target="_blank" rel="noopener noreferrer">旧 B技研（Wayback）</a>
+          </div>
+          <div class="toc-item">
+            <img src="./images/l.png">
+            <a href="https://chromewebstore.google.com/detail/wayback-%E6%96%87%E5%AD%97%E5%8C%96%E3%81%91%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%82%B9/jngnjpbjdiaipglibdleopkfmfohjmhe" target="_blank" rel="noopener noreferrer">Wayback用文字化けフィックス</a>
+          </div>
+
+        </div>
+      </td>
+
+      <td class="imgcell">
+        <img src="./images/sw.jpg" width="300" alt="software">
+      </td>
+    </tr>
+
+  </table>
+
+  <div class="btl-footer">
+    Copyright(c) 1998–2002, 2026 Shuich NAKAMURA All rights reserved<br>
+    You can link this page freely.<br>
+  </div>
+
+</div>

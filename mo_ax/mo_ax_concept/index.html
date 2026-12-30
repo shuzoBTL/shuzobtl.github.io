@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>modern ax コンセプト</title>
+
+<style>
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #EEEEEE;
+}
+
+.btl-wrapper {
+  width: 760px;
+  margin: 0 auto;
+  background: #EEEEEE;
+  padding: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.section-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #2040B0;
+  margin: 24px 0 12px;
+  border-bottom: 2px solid #2040B0;
+  padding-bottom: 6px;
+}
+
+/* タイトル */
+.btl-title {
+  text-align: center;
+  color: #2040B0;
+  font-size: 2rem;
+  margin: 10px 0 4px 0; /* 旧B技研の“すぐ下に田の字”感 */
+}
+
+/* TABLE は枠なし・collapse なし */
+.btl-table {
+  width: 760px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* td の余白ゼロ */
+.btl-table td {
+  margin: 0;
+  padding: 0;
+  border: none;
+  vertical-align: top;
+}
+
+/* 画像セル：行ボックスを完全に殺す（青線対策の決定打） */
+.imgcell {
+  line-height: 0;
+  font-size: 0;
+}
+
+img {
+  display: block;
+  border: none;
+}
+
+/* TOC セル内部余白 */
+.toc-inner {
+  padding: 20px;
+}
+
+/* What's New セル内部余白 */
+.content-inner {
+  padding: 20px;
+}
+
+/* TOC 行（24px 行高） */
+.toc-item {
+  display: flex;
+  align-items: center;
+  height: 24px;
+  line-height: 24px;
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+}
+
+/* 罫線画像（24×24 PNG） */
+.toc-item img {
+  width: 24px;
+  height: 24px;
+  margin: 0 4px 0 0;
+  padding: 0;
+}
+
+/* What's New の行 */
+.btl-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.btl-row a {
+  color: #2040B0;
+  text-decoration: none;
+}
+
+.btl-row a:hover {
+  text-decoration: underline;
+}
+
+/* セクションタイトル */
+.section-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #FF1010;
+  margin-bottom: 8px;
+}
+
+/* フッター */
+.btl-footer {
+  text-align: center;
+  background: #EEE;
+  padding: 10px;
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #2040B0;
+}
+</style>
+</head>
+<body>
+
+<div class="btl-wrapper">
+
+  <div class="btl-title">modern ax コンセプト詳細</div>
+
+  <table class="btl-table">
+
+    <!-- 上段 -->
+    <tr>
+      <td width="300" class="imgcell">
+        <img src="../../images/rachael_ax.png" width="300" alt="Rachael ax key">
+      </td>
+
+      <td>
+        <div class="content-inner">
+		  <div>
+		  modern axコンセプトの紹介ページです。<BR>
+		  「キー以外の何かを付けたらキーボードはどう変わる？」<BR>
+		  modern axはキーボードの可能性を研究するプロジェクトです。
+		  </div>
+
+          <div class="section-title">What's New</div>
+
+          <div class="btl-row">
+            冬コミでRachael、Kampffを公開
+            <b>2026/12/31</b>
+          </div>
+      </td>
+    </tr>
+
+        <!-- 下段 -->
+    <tr>
+      <td class="toccell" colspan="2">
+		■研究テーマ 1 表示<BR>
+		キーに小さな画面を内蔵したら、キーボードはどう変わる？を研究します。
+		<UL>
+		<LI>キーに表示を備えるとは、表示と操作を一体化すること
+		<LI>ヒトがキーの位置や機能を覚えておく負担を軽減できる
+		</UL>
+      </td>
+    </tr>
+	<HR>
+	<tr>
+      <td class="toccell" colspan="2">
+	    ■研究テーマ 2 操作<BR>
+		キーボードに操作支援デバイスを内蔵したら、キーボードはどう変わる？を研究します。<BR>
+		キーボード操作であまり有効に活用されていない親指をもっと活用できないか？<BR>
+		キースイッチ以外の操作デバイスを備えたら、操作性がよくなるか？
+		<UL>
+		<LI>親指の可動範囲の有効活用
+		<LI>キーボードからマウスまで手を伸ばさずにできることを増やす<BR>
+		例えば、カーソル付近にホイールを備える
+		</UL>
+	  </td>
+	</tr>
+	<HR>
+	<tr>
+      <td class="toccell" colspan="2">
+	    ■研究を支える思想<BR>
+		主役はヒト、mo axはそれを支援する道具。
+		<UL>
+		<LI>道具は主役を支え、フォローする。
+		<LI>見えるから、機能を覚えなくていい。
+		<LI>見えるから、通知を忘れていても思い出せる。
+		<LI>操作性がよいから、やりたいことが効率的にできる。
+		</UL>
+	  </td>
+	</tr>
+	<HR>
+	<tr>
+      <td class="toccell" colspan="2">
+	    ■研究試作機
+		<OL>
+		<LI>Rachael: 3つの表示キーと操作性支援(親指3uキー、ホイール)を備えた試作1号機
+		<LI>Kampff: 表示キーを13個に増やした試作2号機
+		<LI>Batty: 操作性支援を強化した試作3号機(未公開)
+		<LI>Zohra: 表示キーをもっと増やした試作4号機(未公開)
+		</OL>
+	  </td>
+	</tr>
+
+  </table>
+
+  <div class="btl-footer">
+    Copyright(c) 2026 Shuich NAKAMURA All rights reserved<br>
+    You can link this page freely.<br>
+  </div>
+
+</div>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>modern axシリーズ: No.1 Rachael</title>
+
+<style>
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #EEEEEE;
+}
+
+.btl-wrapper {
+  width: 760px;
+  margin: 0 auto;
+  background: #EEEEEE;
+  padding: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.section-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #2040B0;
+  margin: 24px 0 12px;
+  border-bottom: 2px solid #2040B0;
+  padding-bottom: 6px;
+}
+
+/* タイトル */
+.btl-title {
+  text-align: center;
+  color: #2040B0;
+  font-size: 2rem;
+  margin: 10px 0 4px 0; /* 旧B技研の“すぐ下に田の字”感 */
+}
+
+/* TABLE は枠なし・collapse なし */
+.btl-table {
+  width: 760px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* td の余白ゼロ */
+.btl-table td {
+  margin: 0;
+  padding: 0;
+  border: none;
+  vertical-align: top;
+}
+
+/* 画像セル：行ボックスを完全に殺す（青線対策の決定打） */
+.imgcell {
+  line-height: 0;
+  font-size: 0;
+}
+
+img {
+  display: block;
+  border: none;
+}
+
+/* TOC セル内部余白 */
+.toc-inner {
+  padding: 20px;
+}
+
+/* What's New セル内部余白 */
+.content-inner {
+  padding: 20px;
+}
+
+/* TOC 行（24px 行高） */
+.toc-item {
+  display: flex;
+  align-items: center;
+  height: 24px;
+  line-height: 24px;
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+}
+
+/* 罫線画像（24×24 PNG） */
+.toc-item img {
+  width: 24px;
+  height: 24px;
+  margin: 0 4px 0 0;
+  padding: 0;
+}
+
+/* What's New の行 */
+.btl-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.btl-row a {
+  color: #2040B0;
+  text-decoration: none;
+}
+
+.btl-row a:hover {
+  text-decoration: underline;
+}
+
+/* セクションタイトル */
+.section-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #FF1010;
+  margin-bottom: 8px;
+}
+
+/* フッター */
+.btl-footer {
+  text-align: center;
+  background: #EEE;
+  padding: 10px;
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #2040B0;
+}
+</style>
+</head>
+<body>
+
+<div class="btl-wrapper">
+
+  <div class="btl-title">modern ax 1号機 Rachael</div>
+
+  <table class="btl-table">
+
+    <!-- 上段 -->
+    <tr>
+      <td width="300" class="imgcell">
+        <img src="../../images/rachael_ax.png" width="300" alt="Rachael ax key">
+      </td>
+
+      <td>
+        <div class="content-inner">
+		  <div>
+		  modern axキーボード Rachaelの紹介ページです。<BR>
+		  「キーに画面を付けたら、キーボードはどう変わる？」<BR>
+		  modern axはそれを研究するプロジェクトで、Rachaelはその試作1号機です。
+		  </div>
+
+          <div class="section-title">What's New</div>
+
+          <div class="btl-row">
+            冬コミでRachaelを公開
+            <b>2026/12/31</b>
+          </div>
+      </td>
+    </tr>
+
+        <!-- 下段 -->
+    <tr>
+      <td class="toccell" colspan="2">
+		■Rachaelとは？<BR>
+		キーに小さな画面を内蔵し、操作と表示を一体化したキーボードの研究試作機です。
+		<img src="../../images/rachael.png">
+      </td>
+    </tr>
+	<HR>
+	<tr>
+      <td class="toccell" colspan="2">
+	    ■触ると何が起きる？
+		<OL>
+		<LI>右上の電源キーを押すと、PCがスリープし、キー表示が"Zzz"に変わる。<BR>
+		もう一度押すとPCがスリープから復帰する。<BR>
+		<img src="../../images/pwr_key.png">
+		<LI>右Altキーを押すと、日本語入力と英数入力が切り替わり、キーの表示も連動して変わる
+		<img src="../../images/right_alt_key.png">
+		<LI>ホイールを回すと、Webページがスクロールする
+		<img src="../../images/wheel.png">
+		</OL>
+		■なぜ作った？
+		<UL>
+		<LI>キー自身が機能や状態を教えてくれたら、キーボードがもっと使いやすくなるのでは？
+		<LI>キーボードにホイールを備えると、キーボードがもっと使いやすくなるのでは？
+		</UL>
+		■デモに用いた要素技術
+		<UL>
+		<LI>ハードウェア
+		<UL>
+		<LI>0.42インチTFT、0.96インチTFT表示制御
+		<LI>キーキャップ内蔵TFTとキーボード基板を接続するFPC/FFC機構設計技術
+		<LI>チルトホイールのGPIO入力制御
+		</UL>
+		<LI>ソフトウェア
+		<UL>
+		<LI>Windowsアプリとキーボード間のUSB CDC通信
+		<LI>Windowsの電源・電池状態とキー表示の連動制御
+		<LI>WindowsのIME状態とキー表示の連動制御
+		<LI>Windowsアプリ切替時のIME状態追従制御
+		<LI>キー操作とWindows側の機能を連携させる制御
+		</UL>
+		</UL>
+	  </td>
+	</tr>
+	<tr>
+      <td class="toccell" colspan="2">
+		Rachaelは、映画ブレードランナーにでてくるタイレル社の社長秘書です。<BR>
+		オフィスで使える有能な相棒となるキーボード、を目指して<BR>
+		研究員が好きなブレードランナーの有能な秘書キャラを被せたコードネームにしました。<BR>
+	  </td>
+    </tr>
+
+  </table>
+
+  <div class="btl-footer">
+    Copyright(c) 2026 Shuich NAKAMURA All rights reserved<br>
+    You can link this page freely.<br>
+  </div>
+
+</div>
