@@ -19,7 +19,9 @@ body {
 }
 
 .btl-wrapper {
-  width: 760px;
+  width: max-content;
+  min-width: 760px;
+  max-width: none;
   margin: 0 auto;
 }
 
@@ -33,7 +35,8 @@ body {
 
 /* TABLE は枠なし・collapse なし */
 .btl-table {
-  width: 760px;
+  width: auto;
+  min-width: 760px;
   border-collapse: separate;
   border-spacing: 0;
 }
@@ -64,7 +67,8 @@ img {
 
 /* What's New セル内部余白 */
 .content-inner {
-  padding: 20px;
+  padding: 5px 20px 20px 20px;
+  min-width: 600px;
 }
 
 /* TOC 行（24px 行高） */
@@ -90,7 +94,7 @@ img {
 .btl-row {
   display: flex;
   justify-content: space-between;
-  margin-bottom: 6px;
+  margin-bottom: 2px;
 }
 
 .btl-row a {
@@ -148,13 +152,10 @@ img {
   <div class="btl-row">
     <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAANAAfkDmKxUNURUQ0Q0MFlFQ1RJVVNUQU9GUU1SSDBLVy4u"
        target="_blank" rel="noopener noreferrer">
-      modern ax 製品開発アンケート（匿名・任意回答）
+      modern ax 製品開発アンケート（匿名・任意回答です）
     </a>
     <b>2027/01/01</b>
   </div>
-  <p style="font-size: 12px; margin: 0 0 10px 0;">
-    皆さまのご意見を、modern axの今後の製品開発に役立てます。
-  </p>
 </div>
           <div class="btl-row">
             <a href="./mo_ax/index.html">冬コミでmodern ax公開(ここをクリック)</a>
@@ -169,11 +170,8 @@ img {
 <div class="section-title">History</div>
 
 <div class="btl-row">
-  <span>1999/08/11　B級技術研究所 開設</span>
-</div>
-
-<div class="btl-row">
-  <span>1999〜2002 BeOSやFreeBSD、PCなどの研究</span>
+  <span>1999/08/11　B級技術研究所 開設<BR>
+  1999〜2002 BeOSやFreeBSD、PCなどの研究</span>
 </div>
 
 <div class="btl-row">
